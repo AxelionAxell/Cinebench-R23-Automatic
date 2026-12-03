@@ -1,0 +1,11 @@
+DeviceName,Mode,Iteration,Score,ScreenshotFile,Timestamp,Status,ScoreSource,DurationSeconds,SessionId,Notes
+LAB-RIG-07,MultiCore,1,15187,Run_01.png,2026-12-03 09:12:41,Completed,Ocr,603,20261203-090158,
+LAB-RIG-07,MultiCore,2,15102,Run_02.png,2026-12-03 09:23:52,Completed,Ocr,604,20261203-090158,
+LAB-RIG-07,MultiCore,3,15095,Run_03.png,2026-12-03 09:35:03,Completed,Ocr,603,20261203-090158,
+LAB-RIG-07,MultiCore,4,15061,Run_04.png,2026-12-03 09:46:15,Completed,Manual,605,20261203-090158,OCR low confidence: please verify; score corrected manually
+LAB-RIG-07,MultiCore,5,15078,Run_05.png,2026-12-03 09:57:26,Completed,Ocr,603,20261203-090158,
+LAB-RIG-07,MultiCore,6,,,2026-12-03 10:00:58,Skipped,None,92,20261203-090158,"Skipped by user: Cinebench closed or crashed during the run; this run is discarded."
+LAB-RIG-07,MultiCore,7,15044,Run_07.png,2026-12-03 10:12:37,Completed,Ocr,604,20261203-090158,
+LAB-RIG-07,MultiCore,8,15052,Run_08.png,2026-12-03 10:23:49,Completed,Ocr,603,20261203-090158,
+LAB-RIG-07,MultiCore,9,15031,Run_09.png,2026-12-03 10:35:01,ConfirmedManually,Manual,2700,20261203-090158,Confirmed manually after: Run still active after 45 minutes.
+LAB-RIG-07,MultiCore,10,15040,Run_10.png,2026-12-03 10:46:12,Completed,Ocr,603,20261203-090158,

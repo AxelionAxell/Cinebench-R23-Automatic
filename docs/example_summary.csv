@@ -1,0 +1,2 @@
+SessionId,DeviceName,Mode,Started,Finished,RunsTotal,RunsValid,Average,Highest,Lowest,Deviation,DeviationPercent,StdDev,CoVPercent
+20261203-090158,LAB-RIG-07,MultiCore,2026-12-03 09:12:41,2026-12-03 10:46:12,10,9,15076.67,15187,15031,156,1.03,48.09,0.32

@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- UseWPF gives PresentationCore imaging (PNG encoding) and System.Windows.Automation (UIA client). -->
+    <UseWPF>true</UseWPF>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>CinebenchAutomation.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CinebenchAutomation.Tests" />
+  </ItemGroup>
+
+</Project>

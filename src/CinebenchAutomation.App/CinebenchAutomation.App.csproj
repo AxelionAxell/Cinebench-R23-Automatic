@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>CinebenchAutomation</AssemblyName>
+    <RootNamespace>CinebenchAutomation.App</RootNamespace>
+    <!-- exe / desktop / Explorer icon -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- logo_source.jpg is the original artwork; logo.png (transparent) and app.ico are generated from it. -->
+    <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\app.ico" />
+    <None Include="Assets\logo_source.jpg" />
+    <None Include="Assets\logo_tile.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CinebenchAutomation.Core\CinebenchAutomation.Core.csproj" />
+  </ItemGroup>
+
+</Project>

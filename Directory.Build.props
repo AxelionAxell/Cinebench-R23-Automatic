@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <!-- windows10.0.19041.0 gives access to the built-in Windows.Media.Ocr engine (no extra install). -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Version>0.1.0</Version>
+    <Company>Cinebench Automation</Company>
+    <Product>Cinebench R23 Automation Tool</Product>
+  </PropertyGroup>
+  <!-- Release builds ship only the exe: no .pdb debug-symbol files next to it. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+</Project>
