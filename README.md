@@ -1,6 +1,6 @@
-# Cinebench-R23-Automatic
+# Cinebench R23 Automatic
 
-Automatic Running Cinebench R23 benchmarks easier.
+Automatic Running Cinebench R23 Benchmarks easier.
 
 A small Windows desktop app (C#, .NET 10, WPF) that runs Cinebench R23 CPU benchmarks over and over, notices when each run ends, saves a screenshot of the score, and writes the results and session statistics to CSV. While Cinebench renders, the app does almost nothing, so it doesn't drag the scores down.
 
