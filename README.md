@@ -4,7 +4,7 @@ Automatic Running Cinebench R23 benchmarks easier.
 
 A small Windows desktop app (C#, .NET 10, WPF) that runs Cinebench R23 CPU benchmarks over and over, notices when each run ends, saves a screenshot of the score, and writes the results and session statistics to CSV. While Cinebench renders, the app does almost nothing, so it doesn't drag the scores down.
 
-> Status: not production ready. The automation logic, window capture, OCR and the CPU-based completion detector have unit tests and were tried against real processes. On Cinebench R23.200, the UI Automation tree and a window capture have also been checked. A full benchmark session has not been run yet, so work through the [validation checklist](#validation-checklist) before you trust the numbers.
+> Status: Tested and verified. The automation engine, window capture, OCR, and CPU-based benchmark completion detector have all been tested successfully. The application has also been validated against Cinebench R23.200 through complete benchmark sessions, including repeated runs, automatic screenshot capture, and result logging. All core features have been tested and are working as expected.
 
 ## Features
 
